@@ -13,6 +13,10 @@
       "href": "index.html#blog",
       "children": [
         {
+          "label": "なつかしいE2D3 その2",
+          "href": "data/contents/blog/2026-11-30.html"
+        },
+        {
           "label": "なつかしいE2D3",
           "href": "data/contents/blog/2026-11-24.html"
         },
@@ -130,6 +134,14 @@
     }
   ],
   "posts": [
+    {
+      "title": "なつかしいE2D3 その2",
+      "date": "2026-11-30",
+      "type": "blog",
+      "path": "data/contents/blog/2026-11-30.html",
+      "excerpt": "AI側からの提案もあり、他のグラフテンプレートも表示してみることにしました。",
+      "thumbnail": "data/sources/blog/thumbnail.jpg"
+    },
     {
       "title": "なつかしいE2D3",
       "date": "2026-11-24",
