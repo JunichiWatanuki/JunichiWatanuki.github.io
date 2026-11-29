@@ -47,6 +47,7 @@
 .main-social-youtube{background:#f00}
 .main-social-foursquare{background:#e83f68}
 .main-social-slideshare{background:#0077a8}
+.main-social-mixi{background:#b74420}
 .main-social-8card{background:#468461}
 @media(max-width:700px){.main-footer-social{padding:0 20px 25px}.main-social-link{min-height:40px;padding-inline:.75rem}}
 @media(prefers-reduced-motion:reduce){.main-social-link{transition:none}.main-social-link:hover,.main-social-link:focus-visible{transform:none}}

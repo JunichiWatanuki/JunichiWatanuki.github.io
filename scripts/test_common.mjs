@@ -164,6 +164,66 @@ test('nested article resolves and revalidates the root index', async () => {
   assert.equal(categoryLink.getAttribute('aria-current'), 'page');
 });
 
+async function renderSocial(social, location = 'https://example.test/index.html') {
+  const requests = [];
+  const nested = location.includes('/data/contents/');
+  const page = browser(location, nested
+    ? { root: '../../../', index: '../../../index.json' }
+    : { root: './', index: './index.json' }, async (url, options) => {
+    const address = String(url);
+    requests.push({ address, options });
+    return { ok: true, json: async () => address.endsWith('/assets/profile.json')
+      ? { social } : { menu: [], posts: [] } };
+  });
+  const section = new Element('section');
+  const nav = new Element('nav');
+  section.querySelector = selector => selector === '[data-social-links]' ? nav : null;
+  page.elements['[data-social-section]'] = section;
+  let finish;
+  const rendered = new Promise(resolve => { finish = resolve; });
+  let replacements = 0;
+  nav.replaceChildren = (...children) => {
+    Element.prototype.replaceChildren.call(nav, ...children);
+    if (++replacements === 2) finish();
+  };
+  await withBrowser(page, async () => {
+    const { initCommon } = await import(moduleUrl(commonSource));
+    await initCommon();
+    await rendered;
+  });
+  return { section, nav, requests };
+}
+
+test('mixi2 uses the profile mixi key on the home and article pages', async () => {
+  const social = { mixi: 'https://mixi.social/@sample', github: 'https://github.com/example' };
+  for (const location of ['https://example.test/index.html', 'https://example.test/data/contents/blog/2026-11-24.html']) {
+    const { section, nav, requests } = await renderSocial(social, location);
+    const mixi = nav.children.find(link => link.className === 'main-social-link main-social-mixi');
+    assert.ok(mixi);
+    assert.equal(mixi.href, social.mixi);
+    assert.equal(mixi.textContent, 'm mixi2');
+    assert.equal(mixi.target, '_blank');
+    assert.equal(mixi.rel, 'noopener noreferrer');
+    assert.equal(mixi.getAttribute('aria-label'), 'mixi2（新しいタブで開く）');
+    assert.equal(section.hidden, false);
+    assert.ok(nav.children.some(link => link.href === social.github));
+    const profile = requests.find(request => request.address === 'https://example.test/assets/profile.json');
+    assert.equal(profile?.options?.cache, 'no-cache');
+  }
+});
+
+test('mixi2 is omitted when its URL is missing, empty or unsafe', async () => {
+  for (const mixi of [undefined, '', 'http://mixi.social/@sample', 'javascript:alert(1)']) {
+    const { section, nav } = await renderSocial({ mixi, github: 'https://github.com/example' });
+    assert.ok(nav.children.every(link => link.className !== 'main-social-link main-social-mixi'));
+    assert.equal(nav.children.length, 1);
+    assert.equal(section.hidden, false);
+  }
+  const { section, nav } = await renderSocial({ mixi: '' });
+  assert.equal(nav.children.length, 0);
+  assert.equal(section.hidden, true);
+});
+
 test('browser mocks are restored when the operation throws', async () => {
   const page = browser('https://example.test/index.html', {}, async () => {});
   const descriptors = Object.fromEntries(Object.keys(page.globals).map(key =>

@@ -182,6 +182,7 @@ const socialServices = [
   { id: 'youtube', icon: '▶️', label: 'YouTube' },
   { id: 'foursquare', icon: '📍', label: 'Foursquare' },
   { id: 'slideshare', icon: '📊', label: 'SlideShare' },
+  { id: 'mixi', icon: 'm', label: 'mixi2' },
   { id: '8card', icon: '🪪', label: '8card' }
 ];
 
