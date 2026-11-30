@@ -37,6 +37,30 @@
               "label": "11月",
               "children": [
                 {
+                  "label": "Jog 2026-11-30 20:50:22 JST",
+                  "href": "data/contents/training/2026-11-30_20-50-22.html"
+                },
+                {
+                  "label": "Swim 2026-11-29 18:29:22 JST",
+                  "href": "data/contents/training/2026-11-29_18-29-22.html"
+                },
+                {
+                  "label": "Swim 2026-11-28 19:50:07 JST",
+                  "href": "data/contents/training/2026-11-28_19-50-07.html"
+                },
+                {
+                  "label": "Swim 2026-11-26 22:05:16 JST",
+                  "href": "data/contents/training/2026-11-26_22-05-16.html"
+                },
+                {
+                  "label": "Swim 2026-11-25 21:44:02 JST",
+                  "href": "data/contents/training/2026-11-25_21-44-02.html"
+                },
+                {
+                  "label": "Swim 2026-11-24 22:04:01 JST",
+                  "href": "data/contents/training/2026-11-24_22-04-01.html"
+                },
+                {
                   "label": "Jog 2026-11-23 09:37:25 JST",
                   "href": "data/contents/training/2026-11-23_09-37-25.html"
                 },
@@ -135,12 +159,60 @@
   ],
   "posts": [
     {
+      "title": "Jog 2026-11-30 20:50:22 JST",
+      "date": "2026-11-30",
+      "type": "training",
+      "path": "data/contents/training/2026-11-30_20-50-22.html",
+      "excerpt": "FITデータに記録されたセッションとラップの記録。",
+      "thumbnail": "data/sources/training/thumbnail.jpg"
+    },
+    {
       "title": "なつかしいE2D3 その2",
       "date": "2026-11-30",
       "type": "blog",
       "path": "data/contents/blog/2026-11-30.html",
       "excerpt": "AI側からの提案もあり、他のグラフテンプレートも表示してみることにしました。",
       "thumbnail": "data/sources/blog/thumbnail.jpg"
+    },
+    {
+      "title": "Swim 2026-11-29 18:29:22 JST",
+      "date": "2026-11-29",
+      "type": "training",
+      "path": "data/contents/training/2026-11-29_18-29-22.html",
+      "excerpt": "FITデータに記録されたセッションとラップの記録。",
+      "thumbnail": "data/sources/training/thumbnail.jpg"
+    },
+    {
+      "title": "Swim 2026-11-28 19:50:07 JST",
+      "date": "2026-11-28",
+      "type": "training",
+      "path": "data/contents/training/2026-11-28_19-50-07.html",
+      "excerpt": "FITデータに記録されたセッションとラップの記録。",
+      "thumbnail": "data/sources/training/thumbnail.jpg"
+    },
+    {
+      "title": "Swim 2026-11-26 22:05:16 JST",
+      "date": "2026-11-26",
+      "type": "training",
+      "path": "data/contents/training/2026-11-26_22-05-16.html",
+      "excerpt": "FITデータに記録されたセッションとラップの記録。",
+      "thumbnail": "data/sources/training/thumbnail.jpg"
+    },
+    {
+      "title": "Swim 2026-11-25 21:44:02 JST",
+      "date": "2026-11-25",
+      "type": "training",
+      "path": "data/contents/training/2026-11-25_21-44-02.html",
+      "excerpt": "FITデータに記録されたセッションとラップの記録。",
+      "thumbnail": "data/sources/training/thumbnail.jpg"
+    },
+    {
+      "title": "Swim 2026-11-24 22:04:01 JST",
+      "date": "2026-11-24",
+      "type": "training",
+      "path": "data/contents/training/2026-11-24_22-04-01.html",
+      "excerpt": "FITデータに記録されたセッションとラップの記録。",
+      "thumbnail": "data/sources/training/thumbnail.jpg"
     },
     {
       "title": "なつかしいE2D3",
