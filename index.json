@@ -37,6 +37,54 @@
               "label": "12月",
               "children": [
                 {
+                  "label": "Jog 2026-12-21 20:18:19 JST",
+                  "href": "data/contents/training/2026-12-21_20-18-19.html"
+                },
+                {
+                  "label": "Swim 2026-12-20 19:00:09 JST",
+                  "href": "data/contents/training/2026-12-20_19-00-09.html"
+                },
+                {
+                  "label": "Swim 2026-12-20 18:45:10 JST",
+                  "href": "data/contents/training/2026-12-20_18-45-10.html"
+                },
+                {
+                  "label": "Swim 2026-12-20 18:00:09 JST",
+                  "href": "data/contents/training/2026-12-20_18-00-09.html"
+                },
+                {
+                  "label": "Swim 2026-12-19 19:48:58 JST",
+                  "href": "data/contents/training/2026-12-19_19-48-58.html"
+                },
+                {
+                  "label": "Swim 2026-12-18 22:00:59 JST",
+                  "href": "data/contents/training/2026-12-18_22-00-59.html"
+                },
+                {
+                  "label": "Swim 2026-12-16 21:59:01 JST",
+                  "href": "data/contents/training/2026-12-16_21-59-01.html"
+                },
+                {
+                  "label": "Swim 2026-12-13 18:59:22 JST",
+                  "href": "data/contents/training/2026-12-13_18-59-22.html"
+                },
+                {
+                  "label": "Swim 2026-12-11 21:45:03 JST",
+                  "href": "data/contents/training/2026-12-11_21-45-03.html"
+                },
+                {
+                  "label": "Swim 2026-12-10 22:03:01 JST",
+                  "href": "data/contents/training/2026-12-10_22-03-01.html"
+                },
+                {
+                  "label": "Swim 2026-12-09 22:01:59 JST",
+                  "href": "data/contents/training/2026-12-09_22-01-59.html"
+                },
+                {
+                  "label": "Swim 2026-12-08 21:57:00 JST",
+                  "href": "data/contents/training/2026-12-08_21-57-00.html"
+                },
+                {
                   "label": "Jog 2026-12-07 21:26:56 JST",
                   "href": "data/contents/training/2026-12-07_21-26-56.html"
                 },
@@ -183,6 +231,102 @@
     }
   ],
   "posts": [
+    {
+      "title": "Jog 2026-12-21 20:18:19 JST",
+      "date": "2026-12-21",
+      "type": "training",
+      "path": "data/contents/training/2026-12-21_20-18-19.html",
+      "excerpt": "FITデータに記録されたセッションとラップの記録。",
+      "thumbnail": "data/sources/training/thumbnail.jpg"
+    },
+    {
+      "title": "Swim 2026-12-20 19:00:09 JST",
+      "date": "2026-12-20",
+      "type": "training",
+      "path": "data/contents/training/2026-12-20_19-00-09.html",
+      "excerpt": "FITデータに記録されたセッションとラップの記録。",
+      "thumbnail": "data/sources/training/thumbnail.jpg"
+    },
+    {
+      "title": "Swim 2026-12-20 18:45:10 JST",
+      "date": "2026-12-20",
+      "type": "training",
+      "path": "data/contents/training/2026-12-20_18-45-10.html",
+      "excerpt": "FITデータに記録されたセッションとラップの記録。",
+      "thumbnail": "data/sources/training/thumbnail.jpg"
+    },
+    {
+      "title": "Swim 2026-12-20 18:00:09 JST",
+      "date": "2026-12-20",
+      "type": "training",
+      "path": "data/contents/training/2026-12-20_18-00-09.html",
+      "excerpt": "FITデータに記録されたセッションとラップの記録。",
+      "thumbnail": "data/sources/training/thumbnail.jpg"
+    },
+    {
+      "title": "Swim 2026-12-19 19:48:58 JST",
+      "date": "2026-12-19",
+      "type": "training",
+      "path": "data/contents/training/2026-12-19_19-48-58.html",
+      "excerpt": "FITデータに記録されたセッションとラップの記録。",
+      "thumbnail": "data/sources/training/thumbnail.jpg"
+    },
+    {
+      "title": "Swim 2026-12-18 22:00:59 JST",
+      "date": "2026-12-18",
+      "type": "training",
+      "path": "data/contents/training/2026-12-18_22-00-59.html",
+      "excerpt": "FITデータに記録されたセッションとラップの記録。",
+      "thumbnail": "data/sources/training/thumbnail.jpg"
+    },
+    {
+      "title": "Swim 2026-12-16 21:59:01 JST",
+      "date": "2026-12-16",
+      "type": "training",
+      "path": "data/contents/training/2026-12-16_21-59-01.html",
+      "excerpt": "FITデータに記録されたセッションとラップの記録。",
+      "thumbnail": "data/sources/training/thumbnail.jpg"
+    },
+    {
+      "title": "Swim 2026-12-13 18:59:22 JST",
+      "date": "2026-12-13",
+      "type": "training",
+      "path": "data/contents/training/2026-12-13_18-59-22.html",
+      "excerpt": "FITデータに記録されたセッションとラップの記録。",
+      "thumbnail": "data/sources/training/thumbnail.jpg"
+    },
+    {
+      "title": "Swim 2026-12-11 21:45:03 JST",
+      "date": "2026-12-11",
+      "type": "training",
+      "path": "data/contents/training/2026-12-11_21-45-03.html",
+      "excerpt": "FITデータに記録されたセッションとラップの記録。",
+      "thumbnail": "data/sources/training/thumbnail.jpg"
+    },
+    {
+      "title": "Swim 2026-12-10 22:03:01 JST",
+      "date": "2026-12-10",
+      "type": "training",
+      "path": "data/contents/training/2026-12-10_22-03-01.html",
+      "excerpt": "FITデータに記録されたセッションとラップの記録。",
+      "thumbnail": "data/sources/training/thumbnail.jpg"
+    },
+    {
+      "title": "Swim 2026-12-09 22:01:59 JST",
+      "date": "2026-12-09",
+      "type": "training",
+      "path": "data/contents/training/2026-12-09_22-01-59.html",
+      "excerpt": "FITデータに記録されたセッションとラップの記録。",
+      "thumbnail": "data/sources/training/thumbnail.jpg"
+    },
+    {
+      "title": "Swim 2026-12-08 21:57:00 JST",
+      "date": "2026-12-08",
+      "type": "training",
+      "path": "data/contents/training/2026-12-08_21-57-00.html",
+      "excerpt": "FITデータに記録されたセッションとラップの記録。",
+      "thumbnail": "data/sources/training/thumbnail.jpg"
+    },
     {
       "title": "Jog 2026-12-07 21:26:56 JST",
       "date": "2026-12-07",
